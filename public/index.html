@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>NJ Atlas • Traffic Count Request</title>
+        <link rel="icon" href="/favicon.ico" />
+    </head>
+    <body>
+        <div class="container py-3">
+            <header class="atlas-banner mb-3">
+                <a class="bi bi-house pe-3 home-button" href="../dashboard" title="return to dashboard"></a>
+
+                <div>NJ Atlas: Traffic Count Request</div>
+                <div class="spacer"></div>
+
+                <div style="display: flex; font-size: 60%; align-items: center">
+                    <i class="bi bi-person-circle pe-1"></i>
+                    <div id="user-name"></div>
+                </div>
+            </header>
+
+            <div class="wizard-progress mb-4">
+                <div class="progress" style="height: 10px">
+                    <div id="progressBar" class="progress-bar" role="progressbar" style="width: 0%" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+                </div>
+
+                <ol class="progress-steps list-unstyled d-flex justify-content-between mt-2 mb-0">
+                    <li class="step-item active" data-step="contact" style="width: 20%; text-align: center">
+                        <span class="badge rounded-pill step-badge">1</span>
+                        <div class="small text-muted">Contact Information</div>
+                    </li>
+                    <li class="step-item" data-step="project" style="width: 20%; text-align: center">
+                        <span class="badge rounded-pill step-badge">2</span>
+                        <div class="small text-muted">Project Information</div>
+                    </li>
+                    <li class="step-item" data-step="manual" style="width: 20%; text-align: center">
+                        <span class="badge rounded-pill step-badge">3</span>
+                        <div class="small text-muted">Manual Count Locations</div>
+                    </li>
+                    <li class="step-item" data-step="atr" style="width: 20%; text-align: center">
+                        <span class="badge rounded-pill step-badge">4</span>
+                        <div class="small text-muted">ATR/AVC Count Locations</div>
+                    </li>
+                    <li class="step-item" data-step="review" style="width: 20%; text-align: center">
+                        <span class="badge rounded-pill step-badge">5</span>
+                        <div class="small text-muted">Review Request</div>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="d-flex justify-content-between mb-3">
+                <button id="btn-prev" class="btn btn-outline-secondary" disabled>&lt; Previous</button>
+                <div>
+                    <button id="btn-next" class="btn btn-primary">Next &gt;</button>
+                    <button id="btn-submit" class="btn btn-success d-none">Submit</button>
+                </div>
+            </div>
+
+            <!-- Panels -->
+            <div id="panel-contact" class="wizard-panel"></div>
+            <div id="panel-project" class="wizard-panel d-none"></div>
+            <div id="panel-manual" class="wizard-panel d-none row"></div>
+            <div id="panel-atr" class="wizard-panel d-none row"></div>
+            <div id="panel-review" class="wizard-panel d-none"></div>
+        </div>
+
+        <!-- Map Off-canvas (shared) -->
+        <!-- <div class="offcanvas offcanvas-end" tabindex="-1" id="mapDrawer" aria-labelledby="mapDrawerLabel">
+            <div class="offcanvas-header">
+                <h5 id="mapDrawerLabel">Select Locations</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body p-0">
+                <div id="mapView" style="height: 70vh"></div>
+                <div class="p-3 border-top">
+                    <div class="input-group">
+                        <input id="sriSearch" class="form-control" placeholder="Search Address, Place or SRI" />
+                        <button id="btn-clear-graphics" class="btn btn-outline-secondary">Clear</button>
+                    </div>
+                    <small class="text-muted">Map enabled when selecting count locations.</small>
+                </div>
+            </div>
+        </div> -->
+    </body>
+</html>
